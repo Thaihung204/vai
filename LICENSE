@@ -1,0 +1,17 @@
+Giấy phép sử dụng: Hoạt hình 3D bằng C++ v1.0
+Bản quyền (c) 2026 MMOwithAI
+
+1. Thư mục thu-vien/ và mã C++ lấy ra từ đó (kể cả các cảnh trong examples/) là phần mềm
+   nguồn mở theo giấy phép MIT của tác giả gốc. Bạn dùng, sửa, chia sẻ phần này theo
+   đúng giấy phép trong thu-vien/LICENSE.
+
+2. Phần còn lại (SKILL.md, README.md, docs/, scripts/, engine/, kịch bản mẫu) thuộc MMOwithAI.
+   Bạn được cài, dùng và sửa trên máy của bạn hoặc của nhóm bạn. Bạn không được đăng
+   công khai hay bán lại phần này, kể cả khi đã sửa.
+
+3. Video làm ra được dùng cho mọi mục đích, kể cả kiếm tiền, quảng cáo, làm cho khách hàng.
+
+Font Be Vietnam Pro theo giấy phép SIL Open Font License.
+Zig, ffmpeg, Playwright và msedge-tts theo giấy phép riêng của từng phần mềm.
+
+Bộ skill được cung cấp "nguyên trạng", không kèm bảo đảm nào.

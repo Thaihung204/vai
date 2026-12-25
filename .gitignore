@@ -1,0 +1,14 @@
+
+node_modules/
+du-an/
+*.mp4
+*.mov
+*.wav
+*.exe
+.env
+
+node_modules/
+du-an/
+*.mp4
+*.mov
+.env

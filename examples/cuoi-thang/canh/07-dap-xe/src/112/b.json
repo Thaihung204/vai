@@ -1,0 +1,10 @@
+{
+  "style": "Mixed frame rate action",
+  "title": "Express Delivery",
+  "action": "A sprinting courier ducks under a giant pedal in a snow tunnel, then looks back at the wheel she passed.",
+  "mechanism": "Hold the giant on threes and the courier on twos while the wheels, cranks and lens run on singles. Release both holds at the duck and solve the limbs to the moving contact points.",
+  "risk": "Watch the satchel clear the pedal at the bottom of the downstroke. The scarf should carry the change of tempo.",
+  "poster": 79,
+  "control": "STUDY_CONTROL=1 samples every motion on singles throughout the chase.",
+  "transfer": "A freediver passes through the opening jaws of a mechanical whale."
+}

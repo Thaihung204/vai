@@ -1,0 +1,3 @@
+{
+  "toi": { "lang": "vi", "ref": "toi.wav", "python": ".venv-vi/Scripts/python.exe", "script": "synth_vi.py", "temperature": 0.8, "note": "Giọng của chính tôi" }
+}

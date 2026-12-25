@@ -1,0 +1,10 @@
+{
+  "style": "Handcrafted low poly animation",
+  "title": "A Course Too Far",
+  "action": "A guest steals the entire roast on a table-length fork while six courtiers duck and the carver raises two cleavers.",
+  "mechanism": "Arrange broad planes around the brow, haunch and silver bevels. Light each modelling quad with one normal derived from both diagonals and keep narrow faces for bent fingers.",
+  "risk": "A smooth normal at a knuckle will smear the passing reflections. Check the tines as the plate leaves frame.",
+  "poster": 86,
+  "control": "STUDY_CONTROL=1 subdivides the two axes of each curved cage with quarter cuts and interpolates normals.",
+  "transfer": "An alpine rescue winch pulls a brass diving suit out of a mountain lake."
+}

@@ -1,0 +1,4 @@
+#!/bin/bash
+# Windows (và máy không có sẵn clang++): dùng trình biên dịch Zig nằm trong .venv của skill.
+# -s: không sinh file .pdb, vì build.sh dọn thư mục tạm bằng rmdir.
+exec "$HH_PYTHON" -m ziglang c++ -include "$HH_ENGINE/win.h" -Wno-everything -s "$@"

@@ -1,0 +1,39 @@
+{
+  "title": "Cuối tháng còn năm chục nghìn, bạn thuộc kiểu nào?",
+  "lang": "vi",
+  "voice": "nam-vi",
+  "captionWords": 4,
+  "captionChars": 20,
+  "lead": 0.05,
+  "tail": 0.16,
+  "ghep": ["năm chục", "cuối tháng", "khóc thầm", "người ta", "siêu nhân", "heo đất", "tiền nhà", "xe đạp", "sống khoẻ"],
+  "nhan": [
+    { "tu": 0, "den": 0, "dong1": "CUỐI THÁNG", "dong2": "CÒN 50 NGHÌN", "mau": "vang" },
+    { "tu": 1, "den": 2, "dong1": "KIỂU 1", "dong2": "KHÓC THẦM", "mau": "vang" },
+    { "tu": 3, "den": 3, "dong1": "KIỂU 2", "dong2": "GỒNG", "mau": "do" },
+    { "tu": 4, "den": 4, "dong1": "KIỂU 3", "dong2": "GỌI VỀ NHÀ", "mau": "vang" },
+    { "tu": 5, "den": 5, "dong1": "KIỂU 4", "dong2": "ĂN TRƯỚC TÍNH SAU", "mau": "do" },
+    { "tu": 6, "den": 6, "dong1": "KIỂU 5", "dong2": "ĐẠP XE CHO KHOẺ", "mau": "vang" },
+    { "tu": 7, "den": 7, "dong1": "KIỂU 6", "dong2": "TỰ CẤP TỰ TÚC", "mau": "vang" },
+    { "tu": 8, "den": 8, "dong1": "KIỂU 7", "dong2": "BÁN BÁNH", "mau": "vang" },
+    { "tu": 9, "den": 9, "dong1": "KIỂU 8", "dong2": "NÉ CHỦ NHÀ", "mau": "do" },
+    { "tu": 11, "den": 11, "dong1": "MÙNG MỘT", "dong2": "LƯƠNG VỀ", "mau": "vang" },
+    { "tu": 12, "den": 12, "dong1": "KIỂU HIẾM NHẤT", "dong2": "CÓ HEO ĐẤT", "mau": "vang" }
+  ],
+  "shots": [
+    { "canh": "canh/01-nam-chuc", "say": "Cuối tháng còn đúng *năm chục nghìn*, bạn thuộc kiểu nào?" },
+    { "canh": "canh/02-khoc-tham", "say": "Kiểu một, *khóc thầm*." },
+    { "canh": "canh/03-may-khoc", "say": "Nhưng vẫn đăng ảnh, ghi là *trời đẹp quá*." },
+    { "canh": "canh/04-gong", "say": "Kiểu hai, *gồng*. Ai hỏi cũng nói, anh ổn." },
+    { "canh": "canh/05-goi-ve-nha", "say": "Kiểu ba, tự nhiên *nhớ mẹ*. Gọi về hỏi thăm, tiện hỏi vay." },
+    { "canh": "canh/06-tiec", "say": "Kiểu bốn, *ăn trước đã*, tính sau." },
+    { "canh": "canh/07-dap-xe", "say": "Kiểu năm, cất xe máy, đạp xe đi làm. Ai hỏi thì bảo *sống khoẻ*." },
+    { "canh": "canh/08-trong-rau", "say": "Kiểu sáu, ra ban công *trồng củ cải*." },
+    { "canh": "canh/09-ban-banh", "say": "Kiểu bảy, ngủ dậy là *bán bánh* kiếm thêm." },
+    { "canh": "canh/10-tron-no", "say": "Kiểu tám, nghe tiếng *chủ nhà* là chạy." },
+    { "canh": "canh/11-troi", "tu": 42, "say": "Còn lại thì *thả trôi*, tới đâu hay tới đó." },
+    { "canh": "canh/12-luong-ve", "say": "Rồi mùng một lương về, ai cũng thành *siêu nhân*. Được đúng ba ngày." },
+    { "canh": "canh/13-heo-dat", "say": "Hiếm nhất là người có *heo đất*, mỗi ngày bỏ vào mười nghìn." },
+    { "canh": "canh/14-cau-hoi", "say": "Còn bạn, *kiểu số mấy*?" }
+  ]
+}

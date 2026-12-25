@@ -1,0 +1,9 @@
+{
+  "name": "hoat-hinh-3d-cpp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "630 phong cách hoạt hình 3D dựng bằng C++, ghép thành video dọc có giọng đọc và phụ đề tiếng Việt",
+  "scripts": { "cai": "npm install && node scripts/hh.mjs cai" },
+  "dependencies": { "msedge-tts": "^2.0.0", "playwright": "^1.48.0" }
+}

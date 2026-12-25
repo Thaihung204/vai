@@ -1,0 +1,10 @@
+{
+  "style": "Feature CGI with squash and stretch",
+  "title": "Short Stack, Tall Order",
+  "action": "A young cook absorbs a tower of falling pancakes on a plate before the last one peels off the ceiling onto her hat.",
+  "mechanism": "Compress the cook along the torso and head axes while expanding both cross axes to preserve volume. Stagger a second distortion through the cakes as they land.",
+  "risk": "Check that the shoulders follow the bend, the knees stay beneath the apron and the upper cakes compress after the lower ones.",
+  "poster": 67,
+  "control": "STUDY_CONTROL=1 holds local scale and cake curvature fixed through the same skeletal catch.",
+  "transfer": "Let an exhausted astronaut catch an inflatable rover on a springy landing pad."
+}
